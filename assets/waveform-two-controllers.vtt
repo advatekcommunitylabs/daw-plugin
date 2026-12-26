@@ -1,0 +1,42 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:06.000 line:7%
+Two simulated PixLites share one timeline.
+Centre wall is orange. Side pixels is blue.
+
+00:00:06.000 --> 00:00:12.000 line:7%
+Connect the Centre wall plug-in
+to the first local simulator.
+
+00:00:13.000 --> 00:00:20.000 line:7%
+Choose Cue + intensity.
+Select Aurora Bloom from Output cue.
+
+00:00:20.000 --> 00:00:26.000 line:7%
+Arm the Centre wall output.
+
+00:00:28.000 --> 00:00:36.000 line:7%
+Connect Side pixels to the second simulator.
+Its opening scene is Warm Embers.
+
+00:00:36.000 --> 00:00:43.300 line:7%
+Arm Side pixels.
+Each track has its own intensity curve.
+
+00:00:43.400 --> 00:00:45.360 line:7%
+Playback starts.
+
+00:00:45.400 --> 00:00:51.360 line:7%
+Centre wall plays Aurora Bloom.
+Side pixels plays Warm Embers.
+
+00:00:51.400 --> 00:00:55.360 line:7%
+Centre wall switches to Violet Drift.
+Side pixels switches to Prism Chase.
+
+00:00:55.400 --> 00:00:59.360 line:7%
+Aurora Bloom and Warm Embers return.
+Both intensity curves fade towards zero.
+
+00:00:59.400 --> 00:01:00.000 line:7%
+Both outputs reach 0%.
