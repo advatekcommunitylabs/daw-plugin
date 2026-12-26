@@ -7,9 +7,9 @@
 <meta name="description" content="Place PixLite Mk3 lighting scenes on your music timeline. Watch a 48-second Waveform recording, follow the first cue guide and explore the Community Labs plug-in.">
 <title>PixLite Mk3 DAW Plug-in | Advatek Community Labs</title>
 <link rel="icon" href="./assets/beat.svg">
-<link rel="stylesheet" href="./styles.css?v=waveform14">
+<link rel="stylesheet" href="./styles.css?v=host-guides">
 
-<script src="./app.js?v=waveform14" defer></script>
+<script src="./app.js?v=host-guides" defer></script>
 </head>
 <body>
 <svg aria-hidden="true" class="symbols" xmlns="http://www.w3.org/2000/svg">
@@ -93,7 +93,7 @@
   <div class="wrap split">
    <div><h2>Your first cue</h2>
     <p>Try a cue with the built-in mock controller. In the recording, switch between Fold and Dots to follow the same beat on each track.</p>
-    <a class="textlink" href="#waveform-14">Watch the Waveform 14 tutorial (1 min) <svg aria-hidden="true"><use href="#play"/></svg></a>
+    <p class="small host-links">One-minute guides for <a href="#ableton-live-12">Ableton Live 12</a>, <a href="#reaper-7">REAPER 7</a> and <a href="#waveform-14">Waveform 14</a>.</p>
     <div class="steps" id="steps">
      <details open><summary>Install the plug-in</summary><p>Check <a href="#downloads">platform availability</a> first. With a compatible build installed, rescan VST3 plug-ins in your DAW. Insert <b>PixLite Mk3</b> as an effect on an active audio track. Use a spare copy of your project.</p></details>
      <details><summary>Choose a scene</summary><p>Select <b>Stage left (mock)</b>, <b>Cue + intensity</b> and <b>Intro.scn</b>. Set playback to Once and intensity to 20%. Press Arm mock, then Play Now. Look for one accepted cue. Disarm before editing.</p></details>
@@ -114,7 +114,25 @@
   </div>
  </section>
  <section class="wrap pad" id="tutorials">
-  <article class="split" id="waveform-14">
+  <article class="split host-guide" id="ableton-live-12">
+   <div>
+    <h2>Getting started in Ableton Live 12</h2>
+    <p>In Arrangement View, put Trigger on its own lane. Start the scene at bar 2 and draw a rise and fall with Intensity.</p>
+    <p class="small" id="ableton-live-12-note">1 minute · Illustrated VST3 guide. The graph uses a standalone plug-in test with a local simulator. This workflow still needs testing in Ableton Live 12.</p>
+    <a href="https://www.ableton.com/en/live-manual/12/automation-and-editing-envelopes/" class="textlink">Ableton Live 12 manual</a>
+   </div>
+   <video id="ableton-live-12-tutorial" width="1920" height="1080" controls playsinline preload="none" aria-label="Getting started in Ableton Live 12" aria-describedby="ableton-live-12-note" poster="./assets/ableton-live-12.jpg" src="./assets/ableton-live-12.mp4"></video>
+  </article>
+  <article class="split host-guide" id="reaper-7">
+   <div>
+    <h2>Getting started in REAPER 7</h2>
+    <p>Add PixLite Mk3 to the track FX chain. Show the Trigger and Intensity envelopes, then shape a four-bar cue in Trim/Read mode.</p>
+    <p class="small" id="reaper-7-note">1 minute · Illustrated VST3 guide. The graph uses a standalone plug-in test with a local simulator. This workflow still needs testing in REAPER 7.</p>
+    <a href="https://www.reaper.fm/userguide.php" class="textlink">REAPER 7 manual</a>
+   </div>
+   <video id="reaper-7-tutorial" width="1920" height="1080" controls playsinline preload="none" aria-label="Getting started in REAPER 7" aria-describedby="reaper-7-note" poster="./assets/reaper-7.jpg" src="./assets/reaper-7.mp4"></video>
+  </article>
+  <article class="split host-guide" id="waveform-14">
    <div>
     <h2>Getting started in Waveform 14</h2>
     <p>Choose a SHOWTime scene, place its MIDI cue on the beat and draw a brightness curve. Follow the blue track for the outer dots and the orange track for the centre grid.</p>
