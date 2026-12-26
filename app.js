@@ -59,7 +59,15 @@ function watch(time) {
   take.play().catch(()=>take.focus())
 }
 $('#demo').onclick=()=>watch(0)
-take.onplay=()=>windowClip.pause()
+const tutorial = $('#waveform-tutorial')
+tutorial.onplay = () => {
+  take.pause()
+  windowClip.pause()
+}
+take.onplay = () => {
+  tutorial.pause()
+  windowClip.pause()
+}
 for (const b of all('[data-burst]')) b.onclick=()=>watch(Number(b.dataset.burst))
 const chapters=all('[data-time]')
 for(const button of chapters) button.onclick=()=>watch(Number(button.dataset.time))
@@ -104,7 +112,7 @@ for (const build of builds) {
 // reduced-motion preferences take precedence over automatic playback.
 const windowClip = $('#windowClip')
 windowClip.muted = true
-windowClip.onplay = () => { seen=true; take.pause() }
+windowClip.onplay = () => { seen=true; take.pause(); tutorial.pause() }
 let seen = false
 const clipPlay = $('#clipPlay')
 windowClip.controls = false
@@ -151,7 +159,7 @@ syncClip()
 const observer = new IntersectionObserver(([entry]) => {
   if (!entry.isIntersecting) {
     windowClip.pause()
-  } else if (!seen && entry.intersectionRatio >= .55 && take.paused && !popup.open &&
+  } else if (!seen && entry.intersectionRatio >= .55 && take.paused && tutorial.paused && !popup.open &&
              !matchMedia('(prefers-reduced-motion: reduce)').matches) {
     seen = true
     windowClip.play().catch(()=>{})
@@ -164,6 +172,7 @@ const content = $('#popContent')
 function openDialog(kind,title,body) {
   windowClip.pause()
   take.pause()
+  tutorial.pause()
   $('#popKind').textContent = kind
   content.innerHTML = '<h2 id="popTitle">' + title + '</h2>' + body
   if (!popup.open) popup.showModal()

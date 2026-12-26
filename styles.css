@@ -79,6 +79,9 @@ details p{padding-bottom:22px;font-size:15px}
 .editor{margin-left:7%}
 .editor video{border:1px solid var(--line);border-radius:10px;background:#111}
 .editor figcaption{text-align:center}
+#waveform-14{scroll-margin-top:90px;padding-bottom:clamp(36px,5vw,72px);margin-bottom:clamp(36px,5vw,72px);border-bottom:1px solid var(--line)}
+#waveform-note{margin-top:16px}
+#waveform-tutorial{border-radius:4px;background:#101114}
 #guides{display:grid;grid-template-columns:1fr 1fr;gap:0 6%;margin-top:32px}
 .guide{display:flex;align-items:center;text-align:left;padding:24px 0;gap:18px;border-top:1px solid var(--line)}
 .guide span{color:var(--accent);font-size:14px;font-weight:600}

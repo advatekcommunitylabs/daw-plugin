@@ -7,9 +7,9 @@
 <meta name="description" content="Place PixLite Mk3 lighting scenes on your music timeline. Watch a 48-second Waveform recording, follow the first cue guide and explore the Community Labs plug-in.">
 <title>PixLite Mk3 DAW Plug-in | Advatek Community Labs</title>
 <link rel="icon" href="./assets/beat.svg">
-<link rel="stylesheet" href="./styles.css">
+<link rel="stylesheet" href="./styles.css?v=waveform14">
 
-<script src="./app.js?mix=grime" defer></script>
+<script src="./app.js?v=waveform14" defer></script>
 </head>
 <body>
 <svg aria-hidden="true" class="symbols" xmlns="http://www.w3.org/2000/svg">
@@ -93,6 +93,7 @@
   <div class="wrap split">
    <div><h2>Your first cue</h2>
     <p>Try a cue with the built-in mock controller. In the recording, switch between Fold and Dots to follow the same beat on each track.</p>
+    <a class="textlink" href="#waveform-14">Watch the Waveform 14 tutorial (1 min) <svg aria-hidden="true"><use href="#play"/></svg></a>
     <div class="steps" id="steps">
      <details open><summary>Install the plug-in</summary><p>Check <a href="#downloads">platform availability</a> first. With a compatible build installed, rescan VST3 plug-ins in your DAW. Insert <b>PixLite Mk3</b> as an effect on an active audio track. Use a spare copy of your project.</p></details>
      <details><summary>Choose a scene</summary><p>Select <b>Stage left (mock)</b>, <b>Cue + intensity</b> and <b>Intro.scn</b>. Set playback to Once and intensity to 20%. Press Arm mock, then Play Now. Look for one accepted cue. Disarm before editing.</p></details>
@@ -113,6 +114,14 @@
   </div>
  </section>
  <section class="wrap pad" id="tutorials">
+  <article class="split" id="waveform-14">
+   <div>
+    <h2>Getting started in Waveform 14</h2>
+    <p>Choose a SHOWTime scene, place its MIDI cue on the beat and draw a brightness curve. Follow the blue track for the outer dots and the orange track for the centre grid.</p>
+    <p class="small" id="waveform-note">1 minute · Windows VST3. The tutorial cuts from the MIDI handle to the arranged clips. Playback uses an earlier plug-in recording and a rendered LED preview.</p>
+   </div>
+   <video id="waveform-tutorial" width="1920" height="1080" controls playsinline preload="none" aria-label="Getting started in Waveform 14" aria-describedby="waveform-note" poster="./assets/waveform-14.jpg" src="./assets/waveform-14.mp4"></video>
+  </article>
   <h2>Build your live set</h2>
   <p>Each guide takes about a minute.</p>
   <div id="guides"></div>
