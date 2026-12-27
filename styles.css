@@ -3,11 +3,11 @@
 @font-face{font-family:Forma;src:local("Forma DJR Display Bold"),local("FormaDJRDisplay-Bold");font-weight:700}
 :root{
  color-scheme:dark;--bg:#202026;--panel:#28282f;--raised:#202026;--ink:#fff;--body:#c5c5ca;
- --muted:#a5a5ad;--line:#45454e;--accent:#ff7549;--action:#f15b2c;--peaks:#92929a;--head:78px;
+ --muted:#a5a5ad;--line:#45454e;--accent:#ff7549;--action:#f15a2c;--peaks:#92929a;--head:78px;
  --display:Deck,Forma,Helvetica,Arial,sans-serif;
 }
 :root[data-theme="light"]{
- color-scheme:light;--bg:#f9f9f9;--panel:white;--raised:#f1f1f2;--ink:#343436;--body:#414146;
+ color-scheme:light;--bg:#f9f9f9;--panel:white;--raised:#f1f1f2;--ink:#353436;--body:#414146;
  --muted:#626269;--line:#dcdce0;--accent:#b83c0d;--peaks:#72737c;
 }
 *{box-sizing:border-box}
@@ -245,7 +245,7 @@ main{overflow:clip}
  .clip-tools:not([hidden]){gap:2px}
 }
 
-header,footer{background:#343436}
+header,footer{background:#353436}
 [data-theme=light] :is(header,footer){background:white}
 .brand{width:calc(var(--head) * 2.02);overflow:hidden}
 .brand img{width:133.333%;max-width:none;flex:none;margin-left:-16.6667%}
@@ -291,3 +291,26 @@ dialog #popContent img{max-height:72vh;object-fit:contain}
  .frames button{min-width:78%;scroll-snap-align:start}
  .frames button:focus-visible{outline-offset:-3px}
 }
+
+
+/* Short native DAW demos, separate from the longer walkthroughs. */
+.native-daws{scroll-margin-top:18px;margin-bottom:clamp(56px,7vw,100px)}
+.native-intro{margin-bottom:clamp(20px,3vw,36px)}
+.native-intro h2{margin:0 0 12px}
+.native-intro p{max-width:65ch}
+.native-demo{grid-template-columns:minmax(0,34%) minmax(0,60%);gap:6%;align-items:center;padding:clamp(18px,2.5vw,34px) 0;margin:0;border-top:1px solid var(--line);border-bottom:0;scroll-margin-top:16px}
+.native-demo h3{font:700 clamp(25px,2.4vw,34px)/1.15 var(--display);letter-spacing:-.025em;margin:0 0 12px;color:var(--ink)}
+.native-demo p{max-width:39ch}
+.native-demo .native-meta{margin-top:12px;color:var(--muted)}
+.native-demo video{min-width:0;width:100%;object-fit:contain;border:1px solid var(--line);border-radius:4px;background:#101114}
+.native-demo video:focus-visible{outline:2px solid var(--accent);outline-offset:4px}
+.native-disclosure{max-width:75ch;margin-top:10px;padding-top:14px;border-top:1px solid var(--line);color:var(--muted)}
+.guide-heading{margin-bottom:32px}
+@media(max-width:790px){
+ .native-demo{grid-template-columns:minmax(0,1fr);gap:16px;padding:24px 0}
+ .native-demo h3{margin-bottom:6px}
+ .native-demo p{max-width:54ch}
+ .native-demo .native-meta{margin-top:8px}
+}
+
+.walkthrough-title{font:700 clamp(29px,3vw,44px)/1.12 var(--display);letter-spacing:-.03em;margin:0 0 16px;color:var(--ink)}
