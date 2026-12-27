@@ -53,9 +53,23 @@ $('#theme').onclick = () => {
 
 const take = $('#take')
 const duration = 48
+let pendingTakeTime = null
+take.addEventListener('loadedmetadata', () => {
+  if (pendingTakeTime !== null) {
+    take.currentTime = pendingTakeTime
+    pendingTakeTime = null
+  }
+})
 function watch(time) {
   take.scrollIntoView({block:'center',behavior:'instant'})
-  if (Number.isFinite(time)) take.currentTime=time
+  if (Number.isFinite(time)) {
+    if (take.readyState >= 1) {
+      pendingTakeTime = null
+      take.currentTime = time
+    } else {
+      pendingTakeTime = time
+    }
+  }
   take.play().catch(()=>take.focus())
 }
 $('#demo').onclick=()=>watch(0)
@@ -198,8 +212,8 @@ for (const button of all('[data-video]')) {
     const film = button.dataset.video === 'afterglow'
     openDialog('Waveform 14 · VST3',
       film ? 'Afterglow' : button.dataset.video==='hardware' ? 'E16-S and A4-S' : 'Fold and Dots',
-      '<video playsinline controls preload="metadata" ' + (film ? 'poster="./assets/film.png"' : '') +
-      ' src="./assets/' + button.dataset.video + '.mp4' + (button.dataset.video === 'output' ? '' : '?mix=grime') + '"></video><p>' +
+      '<video playsinline controls preload="metadata" ' + (film ? 'poster="./assets/film.png?v=clean"' : '') +
+      ' src="./assets/' + button.dataset.video + '.mp4' + (button.dataset.video === 'output' ? '?v=clean' : '?mix=grime&v=clean') + '"></video><p>' +
       (film ? 'The live plug-in windows sit over a clean replay of the same Waveform edit. The LED preview is rendered from the Studio scenes with sampled controller levels. The grime instrumental was added after recording.' : button.dataset.video==='hardware' ? 'Both live plug-in windows over a clean replay of the Waveform timeline. Fold triggers eight cues on the E16-S and Dots triggers six on the A4-S. The grime instrumental was added after recording.' : 'The Fold and Dots plug-in windows are from the same hardware recording as the LED preview.') + '</p>')
     $('dialog video').play().catch(() => {})
   }
@@ -278,7 +292,7 @@ const guides = [
 function guide(i) {
   const entry = guides[i]
   openDialog('Tutorial 0' + (i+1) + ' / 06 · 1 min read',entry.title,
-    (entry.image ? '<img src="./assets/' + entry.image + '.png" alt="' + entry.alt + '">' : '') +
+    (entry.image ? '<img src="./assets/' + entry.image + '.png?v=clean" alt="' + entry.alt + '">' : '') +
     '<ol>' + entry.steps.map(s => '<li>' + s + '</li>').join('') + '</ol>' +
     '<button class="btn" id="next">' + (i+1 < guides.length ? 'Next guide ' + icon('arr') : 'Finish') + '</button>')
   $('#next').onclick = () => i+1 < guides.length ? guide(i+1) : popup.close()
@@ -290,3 +304,4 @@ guides.forEach((item,i) => {
   button.onclick = () => guide(i)
   $('#guides').append(button)
 })
+

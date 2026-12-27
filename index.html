@@ -7,9 +7,9 @@
 <meta name="description" content="Trigger SHOWTime scenes and automate brightness from your DAW. Watch Ableton Live, Bitwig Studio and Waveform on Windows.">
 <title>PixLite Mk3 DAW Plug-in | Advatek Community Labs</title>
 <link rel="icon" href="./assets/beat.svg">
-<link rel="stylesheet" href="./styles.css?v=daw-demos">
+<link rel="stylesheet" href="./styles.css?v=daw-demos-2">
 
-<script src="./app.js?v=host-guides" defer></script>
+<script src="./app.js?v=clean-media" defer></script>
 </head>
 <body>
 <svg aria-hidden="true" class="symbols" xmlns="http://www.w3.org/2000/svg">
@@ -62,7 +62,7 @@
     <h2 id="takeTitle">Afterglow in Waveform 14</h2>
     <span>48 seconds · 120 BPM · Grime instrumental</span>
    </div>
-   <video id="take" controls playsinline preload="metadata" poster="./assets/film.png" aria-describedby="takeDesc" src="./assets/afterglow.mp4?mix=grime"></video>
+   <video id="take" controls playsinline preload="metadata" poster="./assets/film.png?v=clean" aria-describedby="takeDesc" src="./assets/afterglow.mp4?mix=grime&amp;v=clean"></video>
    <div class="chapters" role="group" aria-label="Jump to a song section">
     <button data-time="0">Intro</button><button data-time="8">Groove</button><button data-time="16">Build</button><button data-time="24">Break</button><button data-time="32">Drop</button><button data-time="44">Outro</button>
    </div>
@@ -70,7 +70,7 @@
    <p class="small provenance">The plug-in windows show a live run with an E16-S and an A4-S. The LED preview uses the Studio scenes and measured controller levels. The timeline shows a replay of the original edit. The grime instrumental was added to the video afterwards. <button class="textlink" data-video="hardware">Watch Waveform without the LED preview</button></p>
    <div class="frames">
     <button data-photo="tracks"><img src="./assets/tracks.png" loading="lazy" alt="Fold and Dots MIDI clips and intensity automation in Waveform"><span>Scene clips and intensity</span></button>
-    <button data-photo="armed"><img src="./assets/armed.png" loading="lazy" alt="PixLite Mk3 showing an accepted cue and intensity"><span>Inside the plug-in</span></button>
+    <button data-photo="armed"><img src="./assets/armed.png?v=clean" loading="lazy" alt="PixLite Mk3 showing an accepted cue and intensity"><span>Inside the plug-in</span></button>
     <button data-photo="waveform"><img src="./assets/waveform.png" loading="lazy" alt="Waveform arrangement with both lighting tracks"><span>Full arrangement</span></button>
    </div>
    <a class="see-editor" href="#start">Follow this moment in the plug-in <svg class="sm"><use href="#arr"/></svg></a>
@@ -102,7 +102,7 @@
     </div>
    </div>
    <figure class="editor">
-    <video id="windowClip" data-track="fold" width="812" height="598" muted playsinline controls preload="metadata" aria-label="Recorded Waveform session. Select Fold or Dots to follow its cues and brightness." src="./assets/output.mp4"></video>
+    <video id="windowClip" data-track="fold" width="812" height="598" muted playsinline controls preload="metadata" aria-label="Recorded Waveform session. Select Fold or Dots to follow its cues and brightness." src="./assets/output.mp4?v=clean"></video>
     <div class="clip-tools" hidden>
      <button class="icon" id="clipPlay" aria-label="Play editor recording"><svg><use href="#play"/></svg></button>
      <input id="clipSeek" type="range" min="0" max="48" value="0" step="0.1" aria-label="Seek editor recording">
