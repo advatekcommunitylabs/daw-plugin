@@ -314,3 +314,9 @@ dialog #popContent img{max-height:72vh;object-fit:contain}
 }
 
 .walkthrough-title{font:700 clamp(29px,3vw,44px)/1.12 var(--display);letter-spacing:-.03em;margin:0 0 16px;color:var(--ink)}
+
+/* Product overview below the hero. */
+.product-overview{width:min(100%,1050px);margin:0 0 clamp(44px,5vw,76px);color:var(--body);font-size:clamp(17px,1.32vw,20px);line-height:1.65}
+.product-overview p{max-width:none;margin:0;text-wrap:pretty}
+.product-overview p+p{margin-top:16px}
+.product-overview a{font-weight:700;color:var(--ink);text-decoration:underline;text-underline-offset:3px}
