@@ -291,7 +291,7 @@ const guides = [
 ]
 function guide(i) {
   const entry = guides[i]
-  openDialog('Tutorial 0' + (i+1) + ' / 06 · 1 min read',entry.title,
+  openDialog('Guide',entry.title,
     (entry.image ? '<img src="./assets/' + entry.image + '.png?v=clean" alt="' + entry.alt + '">' : '') +
     '<ol>' + entry.steps.map(s => '<li>' + s + '</li>').join('') + '</ol>' +
     '<button class="btn" id="next">' + (i+1 < guides.length ? 'Next guide ' + icon('arr') : 'Finish') + '</button>')
@@ -300,7 +300,7 @@ function guide(i) {
 guides.forEach((item,i) => {
   const button = document.createElement('button')
   button.className = 'guide'
-  button.innerHTML = '<span>0' + (i+1) + '</span><b>' + item.title + '</b>' + icon('arr')
+  button.innerHTML = '<b>' + item.title + '</b>' + icon('arr')
   button.onclick = () => guide(i)
   $('#guides').append(button)
 })
