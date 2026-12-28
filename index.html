@@ -7,9 +7,9 @@
 <meta name="description" content="Trigger SHOWTime scenes and automate brightness from your DAW. Watch Ableton Live and Bitwig Studio on Windows, and explore the Waveform walkthrough.">
 <title>PixLite Mk3 DAW Plug-in | Advatek Community Labs</title>
 <link rel="icon" href="./assets/beat.svg">
-<link rel="stylesheet" href="./styles.css?v=daw-demos-2">
+<link rel="stylesheet" href="./styles.css?v=daw-demos-3">
 
-<script src="./app.js?v=daw-preview-3" defer></script>
+<script src="./app.js?v=daw-preview-4" defer></script>
 </head>
 <body>
 <svg aria-hidden="true" class="symbols" xmlns="http://www.w3.org/2000/svg">
@@ -49,7 +49,7 @@
     <p>Trigger SHOWTime™ scenes from your DAW and draw brightness curves alongside your music.</p>
     <div class="actions">
      <button class="btn primary" id="demo"><svg><use href="#play"/></svg>Watch the session</button>
-     <a class="btn" href="#downloads">Request beta access<svg><use href="#arr"/></svg></a>
+     <a class="btn" href="#downloads">Download<svg><use href="#arr"/></svg></a>
     </div>
    </div>
    <figure class="cover">
@@ -57,21 +57,21 @@
     <figcaption>Sanctuary, Adelaide Fringe <button data-projects>View projects <svg class="sm"><use href="#arr"/></svg></button></figcaption>
    </figure>
   </div>
-  <div class="native-intro">
-   <p>Trigger SHOWTime™ scenes stored on your PixLite Mk3’s microSD card directly from your DAW. PixLite handles the lighting playback, leaving your computer free to focus on the music. Place lighting cues throughout your arrangement, including repeated sections, and use separate tracks to control multiple PixLite controllers.</p>
-   <p class="small">This project is <a href="https://github.com/advatekcommunitylabs/PixLite-SHOWTime-DAW">open source</a>. <a href="https://www.advateklighting.com/contact">Get in touch</a> if you’d like to contribute.</p>
+  <div class="product-overview">
+   <p>Trigger SHOWTime™ scenes stored on your PixLite Mk3’s microSD card directly from your DAW. PixLite handles the lighting playback, freeing your computer to focus on the music. Place lighting cues throughout your arrangement. Re-order songs or loop music as you please, and your lighting cues follow your arrangement. Use separate tracks to control multiple PixLite controllers.</p>
+   <p>This project is fully <a href="https://github.com/advatekcommunitylabs/PixLite-SHOWTime-DAW">open source</a>. <a href="https://www.advateklighting.com/contact">Get in touch</a> if you’d like to contribute.</p>
   </div>
   <section id="timeline" aria-labelledby="takeTitle">
    <div class="take-head">
     <h2 id="takeTitle">Afterglow in Waveform 14</h2>
-    <span>48 seconds · 120 BPM · Grime instrumental</span>
+    <span>120 BPM · Grime instrumental</span>
    </div>
    <video id="take" controls playsinline preload="metadata" poster="./assets/film.png?v=clean" aria-describedby="takeDesc" src="./assets/afterglow.mp4?mix=grime&amp;v=clean"></video>
    <div class="chapters" role="group" aria-label="Jump to a song section">
     <button data-time="0">Intro</button><button data-time="8">Groove</button><button data-time="16">Build</button><button data-time="24">Break</button><button data-time="32">Drop</button><button data-time="44">Outro</button>
    </div>
    <p id="takeDesc">Fold lights the centre grid. Dots runs the outer chevrons. Watch <button class="textlink" data-burst="14">Ice Dust at 0:15</button> or <button class="textlink" data-burst="30">Gold Dust at 0:31</button> flash across the centre for one second.</p>
-   <p class="small provenance">The plug-in windows show a live run with an E16-S and an A4-S. The LED preview uses the Studio scenes and measured controller levels. The timeline shows a replay of the original edit. The grime instrumental was added to the video afterwards. <button class="textlink" data-video="hardware">Watch Waveform without the LED preview</button></p>
+   <p class="small provenance">The plug-in windows show a live run with an E16-S and an A4-S. The LED preview uses the Studio scenes and measured controller levels. The timeline shows a replay of the original edit. The grime instrumental was added to the video afterwards.</p>
    <div class="frames">
     <button data-photo="tracks"><img src="./assets/tracks.png" loading="lazy" alt="Fold and Dots MIDI clips and intensity automation in Waveform"><span>Scene clips and intensity</span></button>
     <button data-photo="armed"><img src="./assets/armed.png?v=clean" loading="lazy" alt="PixLite Mk3 showing an accepted cue and intensity"><span>Inside the plug-in</span></button>
@@ -97,7 +97,7 @@
   <div class="wrap split">
    <div><h2>Your first cue</h2>
     <p>Try a cue with the built-in mock controller. In the recording, switch between Fold and Dots to follow the same beat on each track.</p>
-    <p class="small host-links"><a href="#native-daws">Watch the plug-in in action</a> or follow the one-minute guides for <a href="#ableton-live-12">Ableton Live 12</a>, <a href="#reaper-7">REAPER 7</a> and <a href="#waveform-14">Waveform 14</a>.</p>
+    <p class="small host-links"><a href="#native-daws">Watch the plug-in in action</a> or follow the guides for <a href="#ableton-live-12">Ableton Live 12</a>, <a href="#reaper-7">REAPER 7</a> and <a href="#waveform-14">Waveform 14</a>.</p>
     <div class="steps" id="steps">
      <details open><summary>Install the plug-in</summary><p>Check <a href="#downloads">platform availability</a> first. With a compatible build installed, rescan VST3 plug-ins in your DAW. Insert <b>PixLite Mk3</b> as an effect on an active audio track. Use a spare copy of your project.</p></details>
      <details><summary>Choose a scene</summary><p>Select <b>Stage left (mock)</b>, <b>Cue + intensity</b> and <b>Intro.scn</b>. Set playback to Once and intensity to 20%. Press Arm mock, then Play Now. Look for one accepted cue. Disarm before editing.</p></details>
@@ -127,7 +127,6 @@
     <div>
      <h3>Ableton Live 12</h3>
      <p id="ableton-live-12-native-description">Recall Aurora Bloom, shape the brightness with an automation curve, then return to Live data.</p>
-     <p class="small native-meta" id="ableton-live-12-native-note">PixLite® E16-S Mk3</p>
     </div>
     <div class="native-preview-placeholder"><p>Preview being updated.</p></div>
    </article>
@@ -135,17 +134,15 @@
     <div>
      <h3>Bitwig Studio</h3>
      <p id="bitwig-native-description">Trigger Warm Embers on a dedicated lighting track and follow the rise and fall of the Intensity curve.</p>
-     <p class="small native-meta" id="bitwig-native-note">14 seconds · PixLite® A4-S Mk3</p>
     </div>
-    <video id="bitwig-native-proof" width="1920" height="1414" controls playsinline preload="none" aria-label="Bitwig Studio: scene cue and intensity automation" aria-describedby="bitwig-native-description bitwig-native-note" poster="./assets/bitwig-native-proof.jpg" src="./assets/bitwig-native-proof.mp4"></video>
+    <video id="bitwig-native-proof" width="1920" height="1414" controls playsinline preload="none" aria-label="Bitwig Studio: scene cue and intensity automation" aria-describedby="bitwig-native-description" poster="./assets/bitwig-native-proof.jpg" src="./assets/bitwig-native-proof.mp4"></video>
    </article>
    <article class="split host-guide native-demo" id="waveform-14-native">
     <div>
      <h3>Waveform 14</h3>
      <p id="waveform-14-native-description">Trigger three scene cues from MIDI clips and shape the brightness from a dedicated automation lane.</p>
-     <p class="small native-meta" id="waveform-14-native-note">18 seconds · PixLite® E16-S Mk3</p>
     </div>
-    <video id="waveform-14-native-proof" width="1600" height="1360" controls playsinline preload="none" aria-label="Waveform 14: MIDI scene cues and intensity automation" aria-describedby="waveform-14-native-description waveform-14-native-note" poster="./assets/waveform-14-night-shift-native-proof.jpg" src="./assets/waveform-14-night-shift-native-proof.mp4"></video>
+    <video id="waveform-14-native-proof" width="1600" height="1360" controls playsinline preload="none" aria-label="Waveform 14: MIDI scene cues and intensity automation" aria-describedby="waveform-14-native-description" poster="./assets/waveform-14-night-shift-native-proof.jpg" src="./assets/waveform-14-night-shift-native-proof.mp4"></video>
    </article>
    <p class="small native-disclosure">Silent screen recordings of native preview tests. The plug-in shows accepted controller commands; physical light output is not shown.</p>
   </div>
@@ -154,7 +151,7 @@
    <div>
     <h3 class="walkthrough-title">Getting started in Ableton Live 12</h3>
     <p>In Arrangement View, put Trigger on its own lane. Start the scene at bar 2 and draw a rise and fall with Intensity.</p>
-    <p class="small" id="ableton-live-12-note">1 minute · Illustrated VST3 guide. The graph uses a standalone plug-in test with a local simulator. <a href="#ableton-live-12-native">Native Ableton Live preview.</a></p>
+    <p class="small" id="ableton-live-12-note">Illustrated VST3 guide. The graph uses a standalone plug-in test with a local simulator.</p>
    </div>
    <video id="ableton-live-12-tutorial" width="1920" height="1080" controls playsinline preload="none" aria-label="Getting started in Ableton Live 12" aria-describedby="ableton-live-12-note" poster="./assets/ableton-live-12.jpg" src="./assets/ableton-live-12.mp4"></video>
   </article>
@@ -170,21 +167,18 @@
    <div>
     <h3 class="walkthrough-title">Getting started in Waveform 14</h3>
     <p>Choose a SHOWTime scene, place its MIDI cue on the beat and draw a brightness curve. Follow the blue track for the outer dots and the orange track for the centre grid.</p>
-    <p class="small" id="waveform-note">Windows VST3. <a href="#waveform-14-native">See the native Waveform test.</a></p>
-    <a class="textlink" href="#waveform-two-controllers">Two PixLites in Waveform 14</a>
+    <p class="small" id="waveform-note">Windows VST3.</p>
    </div>
    <div class="native-preview-placeholder"><p>Preview being updated.</p></div>
   </article>
   <article class="split host-guide" id="waveform-two-controllers">
    <div>
-    <h3 class="walkthrough-title">Two PixLites on one timeline</h3>
-    <p>Control the centre wall and side pixels on separate Waveform 14 tracks, each with its own brightness curve.</p>
-    <p class="small" id="waveform-two-note">Windows VST3 · Separate controller tracks.</p>
+    <h3 class="walkthrough-title">Multiple PixLites on one timeline</h3>
+    <p>Control multiple PixLite controllers from one DAW. Use a separate lighting track for each controller, with its own scene cues and intensity automation.</p>
    </div>
    <div class="native-preview-placeholder"><p>Preview being updated.</p></div>
   </article>
   <h2>Build your live set</h2>
-  <p>Each guide takes about a minute.</p>
   <div id="guides"></div>
  </section>
  <section class="band" id="downloads"><div class="wrap split">
@@ -195,15 +189,16 @@
   </div>
  </div></section>
  <section class="wrap pad split" id="faq">
-  <div><h2>Common questions</h2><p class="community">The plug-in is in private beta. You can <a href="https://github.com/advatekcommunitylabs/PixLite-SHOWTime-DAW">view the source on GitHub</a> now. Public installers are planned after testing.</p></div>
+  <div><h2>Common questions</h2><p class="community">The Windows plug-in is in beta and macOS versions are in alpha. You can <a href="https://github.com/advatekcommunitylabs/PixLite-SHOWTime-DAW">view the source on GitHub</a> now. Public installers are planned after testing.</p></div>
   <div class="faqs">
-   <details><summary>What do I need for a live setup?</summary><p>A compatible DAW, a configured PixLite Mk3 on your network, powered pixels and an industrial microSD card for scenes and playlists. This preview targets API v1.10 and firmware 4.0.0. Test on a rehearsal rig before using any new build on stage.</p></details>
-   <details><summary>Which DAWs have been tested?</summary><p>Version 0.5.3 was tested on Windows x64 in Tracktion Waveform 14.0.41 with PixLite® E16-S Mk3 and PixLite® A4-S Mk3 controllers. Separate Windows VST3 preview tests demonstrate cue and intensity control in <a href="#ableton-live-12-native">Ableton Live 12</a>, <a href="#bitwig-native">Bitwig Studio</a> and <a href="#waveform-14-native">Waveform 14</a>. Clean installer checks and macOS/Logic Pro testing are still pending.</p></details>
+   <details><summary>What do I need for a live setup?</summary><p>A compatible DAW, a configured PixLite Mk3 on your network, powered pixels and a compatible microSD card for scenes and playlists. This preview targets API v1.10 and firmware 4.0.0. Test on a rehearsal rig before using any new build on stage.</p></details>
+   <details><summary>What are the limitations?</summary><p>SHOWTime™ plays one scene at a time across all outputs of a controller, so scenes cannot overlap or crossfade. Choose scenes during your performance and control intensity and live colour from your DAW. Create effects in Advatek’s free <a href="https://www.advateklighting.com/en-us/tools/showtime-studio">SHOWTime™ Studio</a> and upload the scenes to your controller.</p></details>
+   <details><summary>Do I need a special microSD card?</summary><p>A compatible microSD card (FAT32, Class 10 or higher) can run a show. For prolonged use, choose one built for sustained reads. See our <a href="https://www.advateklighting.com/insights/recommended-microsd-cards-for-showtime">microSD card recommendations</a>.</p></details>
    <details><summary>Does SHOWTime Studio stay open?</summary><p>No. Create your pixel animation in Studio and save the scene on the controller. The PixLite plays that file. Your DAW sends cues and level changes. For larger productions, dedicated lighting and video tools can take care of wider show control.</p></details>
    <details><summary>Can I loop or move a cue?</summary><p>Yes. In a host that routes MIDI to the effect, place or duplicate the scene clip on its lighting track. Start just before the note or Trigger step. Jumping into a held note won’t restart the file or locate it halfway through. The plug-in’s Loop option repeats the file on the controller.</p></details>
    <details><summary>Why can’t I see my scenes?</summary><p>Disarm and check the controller, network and card. Scenes and playlists need to be in the card’s root folder. Choose Refresh. If Find misses the controller, try Enter IP. The mock has its own sample files.</p></details>
    <details><summary>Does Disarm turn off the lights?</summary><p>No. It stops this instance sending new commands. The last look can continue. Fade to zero if needed, then stop the transport, disarm and end playback on the controller. Check the lights before leaving the rig.</p></details>
-   <details><summary>Will I need a GitHub account?</summary><p>No. Once we release the plug-in, choose your platform under Downloads to get the installer directly. You can also browse the source without signing in.</p></details>
+   <details><summary>Will I need a GitHub account?</summary><p>No. When an installer is available for your platform, you can download it directly under <a href="#downloads">Downloads</a>. You can also browse the source without signing in. This is an open project where anyone can contribute, but you don’t have to be a developer to use it.</p></details>
   </div>
  </section>
 </main>
