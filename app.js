@@ -106,14 +106,15 @@ document.fonts.load('700 48px Forma').then(fonts => {
 
 // Links remain enquiries until a public GitHub Release has an approved installer.
 const builds = [
-  {name:'Windows x64', format:'VST3', status:'Private preview', asset:null},
-  {name:'macOS', format:'VST3', status:'In development', asset:null},
-  {name:'macOS', format:'AU', status:'In development', asset:null}
+  {name:'Windows x64', format:'VST3', status:'Beta (installer pending)', asset:null},
+  {name:'macOS', format:'VST3', status:'Alpha', asset:null},
+  {name:'macOS', format:'AU', status:'Alpha', asset:null}
 ]
 for (const build of builds) {
   const li = document.createElement('li')
   const title = build.name + ' · ' + build.format
-  const subject = encodeURIComponent('PixLite Mk3 plug-in beta | ' + title)
+  const phase = build.name === 'macOS' ? 'alpha' : 'beta'
+  const subject = encodeURIComponent('PixLite Mk3 plug-in ' + phase + ' | ' + title)
   const body = encodeURIComponent('I would like to test PixLite Mk3 for ' + title + '.\n\nOperating system and version\n\nDAW and version\n\nPixLite model, if available\n')
   const link = build.asset || 'mailto:support@advateklighting.com?subject=' + subject + '&body=' + body
   const action = build.asset ? 'Download' : 'Help test'
@@ -160,9 +161,9 @@ for(const button of all('[data-camera]')) button.onclick=()=>{
 $('#expandClip').onclick=()=>{
   const editor=$('.editor')
   if(document.fullscreenElement)document.exitFullscreen()
-  else if(editor.requestFullscreen)editor.requestFullscreen().catch(()=>$('[data-video=output]').click())
+  else if(editor.requestFullscreen)editor.requestFullscreen().catch(()=>openRecording('output'))
   else if(windowClip.webkitEnterFullscreen)windowClip.webkitEnterFullscreen()
-  else $('[data-video=output]').click()
+  else openRecording('output')
 }
 document.addEventListener('fullscreenchange',()=>{
   $('#expandClip').setAttribute('aria-label', document.fullscreenElement ? 'Exit full screen' : 'Enlarge recording')
@@ -207,17 +208,16 @@ popup.onclose = () => {
   content.replaceChildren()
 }
 
-for (const button of all('[data-video]')) {
-  button.onclick = () => {
-    const film = button.dataset.video === 'afterglow'
+function openRecording(name) {
+    const film = name === 'afterglow'
     openDialog('Waveform 14 · VST3',
-      film ? 'Afterglow' : button.dataset.video==='hardware' ? 'E16-S and A4-S' : 'Fold and Dots',
+      film ? 'Afterglow' : name==='hardware' ? 'E16-S and A4-S' : 'Fold and Dots',
       '<video playsinline controls preload="metadata" ' + (film ? 'poster="./assets/film.png?v=clean"' : '') +
-      ' src="./assets/' + button.dataset.video + '.mp4' + (button.dataset.video === 'output' ? '?v=clean' : '?mix=grime&v=clean') + '"></video><p>' +
-      (film ? 'The live plug-in windows sit over a clean replay of the same Waveform edit. The LED preview is rendered from the Studio scenes with sampled controller levels. The grime instrumental was added after recording.' : button.dataset.video==='hardware' ? 'Both live plug-in windows over a clean replay of the Waveform timeline. Fold triggers eight cues on the E16-S and Dots triggers six on the A4-S. The grime instrumental was added after recording.' : 'The Fold and Dots plug-in windows are from the same hardware recording as the LED preview.') + '</p>')
+      ' src="./assets/' + name + '.mp4' + (name === 'output' ? '?v=clean' : '?mix=grime&v=clean') + '"></video><p>' +
+      (film ? 'The live plug-in windows sit over a clean replay of the same Waveform edit. The LED preview is rendered from the Studio scenes with sampled controller levels. The grime instrumental was added after recording.' : name==='hardware' ? 'Both live plug-in windows over a clean replay of the Waveform timeline. Fold triggers eight cues on the E16-S and Dots triggers six on the A4-S. The grime instrumental was added after recording.' : 'The Fold and Dots plug-in windows are from the same hardware recording as the LED preview.') + '</p>')
     $('dialog video').play().catch(() => {})
-  }
 }
+for (const button of all('[data-video]')) button.onclick = () => openRecording(button.dataset.video)
 
 const projects = [
   ['sanctuary','Sanctuary, Adelaide Fringe','Mapped Studio','insights/mapped'],
