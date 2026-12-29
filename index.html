@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="canonical" href="https://advatekcommunitylabs.github.io/daw-plugin/">
-<meta name="description" content="Trigger SHOWTime scenes and automate brightness from your DAW. Watch Ableton Live and Bitwig Studio on Windows, and explore the Waveform walkthrough.">
+<meta name="description" content="Trigger SHOWTime scenes and automate brightness from your DAW. See the Windows VST3 in Ableton Live, Bitwig Studio, Waveform and REAPER.">
 <title>PixLite Mk3 DAW Plug-in | Advatek Community Labs</title>
 <link rel="icon" href="./assets/beat.svg">
 <link rel="stylesheet" href="./styles.css?v=daw-demos-3">
@@ -126,9 +126,9 @@
    <article class="split host-guide native-demo" id="ableton-live-12-native">
     <div>
      <h3>Ableton Live 12</h3>
-     <p id="ableton-live-12-native-description">Recall Aurora Bloom, shape the brightness with an automation curve, then return to Live data.</p>
+     <p id="ableton-live-12-native-description">Watch Aurora Bloom follow the intensity curve on a PixLite E16-S. The clip shows two separate actions, stopping playback and switching back to Live data.</p>
     </div>
-    <div class="native-preview-placeholder"><p>Preview being updated.</p></div>
+    <video id="ableton-live-12-native-proof" width="1920" height="1162" controls playsinline preload="none" aria-label="Ableton Live 12 with a PixLite E16-S" aria-describedby="ableton-live-12-native-description" poster="./assets/ableton-live-12-e16.jpg" src="./assets/ableton-live-12-e16.mp4"></video>
    </article>
    <article class="split host-guide native-demo" id="bitwig-native">
     <div>
@@ -140,7 +140,7 @@
    <article class="split host-guide native-demo" id="waveform-14-native">
     <div>
      <h3>Waveform 14</h3>
-     <p id="waveform-14-native-description">Trigger three scene cues from MIDI clips and shape the brightness from a dedicated automation lane.</p>
+     <p id="waveform-14-native-description">Three MIDI clips trigger scenes on a PixLite E16-S. A separate intensity lane controls brightness across all three scenes.</p>
     </div>
     <video id="waveform-14-native-proof" width="1600" height="1360" controls playsinline preload="none" aria-label="Waveform 14: MIDI scene cues and intensity automation" aria-describedby="waveform-14-native-description" poster="./assets/waveform-14-night-shift-native-proof.jpg" src="./assets/waveform-14-night-shift-native-proof.mp4"></video>
    </article>
@@ -159,24 +159,27 @@
    <div>
     <h3 class="walkthrough-title">Getting started in REAPER 7</h3>
     <p>Add PixLite Mk3 to the track FX chain. Right-click the track and choose <strong>Track performance options &gt; Prevent anticipative FX</strong>. Use Trigger to start the scene and Intensity to shape its brightness.</p>
-    <p class="small" id="reaper-7-note">Windows VST3.</p>
+    <p class="small" id="reaper-7-note"><strong>Offline setup.</strong> Output stays disarmed while you edit the intensity envelope.</p>
    </div>
-   <div class="native-preview-placeholder"><p>Preview being updated.</p></div>
+   <video id="reaper-7-tutorial" width="1600" height="900" controls playsinline preload="none" aria-label="REAPER 7 offline setup and intensity editing" aria-describedby="reaper-7-note" poster="./assets/reaper-7-offline.jpg" src="./assets/reaper-7-offline.mp4"></video>
   </article>
   <article class="split host-guide" id="waveform-14">
    <div>
     <h3 class="walkthrough-title">Getting started in Waveform 14</h3>
-    <p>Choose a SHOWTime scene, place its MIDI cue on the beat and draw a brightness curve. Follow the blue track for the outer dots and the orange track for the centre grid.</p>
-    <p class="small" id="waveform-note">Windows VST3.</p>
+    <p>Add PixLite Mk3 to a lighting track and connect to your controller. Choose <strong>Cue + intensity</strong>, select a SHOWTime scene and drag its MIDI cue onto the beat.</p>
+    <p>Show the <strong>Intensity</strong> automation lane and draw a ramp. Arm output when you’re ready to play.</p>
    </div>
-   <div class="native-preview-placeholder"><p>Preview being updated.</p></div>
+   <div><a class="btn" href="#waveform-14-native"><svg><use href="#play"/></svg>See the E16-S example</a></div>
   </article>
   <article class="split host-guide" id="waveform-two-controllers">
    <div>
-    <h3 class="walkthrough-title">Multiple PixLites on one timeline</h3>
-    <p>Control multiple PixLite controllers from one DAW. Use a separate lighting track for each controller, with its own scene cues and intensity automation.</p>
+    <h3 class="walkthrough-title">Two-controller simulator in Waveform 14</h3>
+    <p id="simulator-description">Two instances of PixLite Mk3 run on the same timeline. The orange track controls the centre wall and the blue track controls the side pixels. Each has its own scene cues and brightness curve.</p>
    </div>
-   <div class="native-preview-placeholder"><p>Preview being updated.</p></div>
+   <div>
+    <p id="simulator-label"><strong>Local simulator</strong> · No physical controllers connected</p>
+    <video width="1680" height="1170" controls playsinline preload="none" aria-label="Waveform 14 two-controller simulator" aria-describedby="simulator-label simulator-description" poster="./assets/waveform-14-simulator.jpg" src="./assets/waveform-14-simulator.mp4"></video>
+   </div>
   </article>
   <h2>Build your live set</h2>
   <div id="guides"></div>
